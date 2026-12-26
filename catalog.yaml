@@ -7,6 +7,7 @@ name: staples
 
 categories:
   authoring: Write and improve skills, agents, and hooks.
+  reading: Make an answer or a document easier to read.
 
 components:
   - name: brief-skill
@@ -28,3 +29,24 @@ components:
     invocation: manual
     description: Writes, revises, and reviews skills for Claude Code and Codex.
     use_when: ["/write-skill", "writing a skill from a brief", "reviewing a skill's quality"]
+
+  - name: tldr
+    type: skill
+    category: reading
+    path: components/tldr
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Shortens your last answer, or a file, link, or pasted text, keeping facts, caveats, and open questions.
+    use_when: ["/tldr", "an answer is too long"]
+
+  - name: plain
+    type: skill
+    category: reading
+    path: components/plain
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Rewords your last answer, or a file, link, or pasted text, so it reads clearly without cutting anything.
+    use_when: ["/plain", "an answer is hard to follow"]
+    requires: [tldr]
