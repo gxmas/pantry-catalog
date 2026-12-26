@@ -50,3 +50,14 @@ components:
     description: Rewords your last answer, or a file, link, or pasted text, so it reads clearly without cutting anything.
     use_when: ["/plain", "an answer is hard to follow"]
     requires: [tldr]
+
+  - name: summarize
+    type: skill
+    category: reading
+    path: components/summarize
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Answers a request as a short, well-organized summary in plain language, or condenses your last answer when used alone.
+    use_when: ["/summarize", "you want the work done but the answer kept short"]
+    requires: [tldr]
