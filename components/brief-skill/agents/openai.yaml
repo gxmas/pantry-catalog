@@ -1,0 +1,5 @@
+interface:
+  display_name: "Brief a skill"
+  short_description: "Gather requirements and draft skill authoring prompts"
+policy:
+  allow_implicit_invocation: false

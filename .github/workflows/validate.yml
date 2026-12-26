@@ -1,0 +1,52 @@
+name: Validate and publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # The latest release, which is what people who follow this catalog
+      # install, so CI checks the catalog the way they will.
+      - name: Install pantry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP"
+          gh release download --repo gxmas/pantry --pattern 'pantry-*-x86_64-linux.tar.gz*'
+          sha256sum -c pantry-*-x86_64-linux.tar.gz.sha256
+          tar xzf pantry-*-x86_64-linux.tar.gz
+          echo "$RUNNER_TEMP/$(basename pantry-*-x86_64-linux.tar.gz .tar.gz)" >> "$GITHUB_PATH"
+
+      - name: Validate catalog
+        run: |
+          pantry --version
+          pantry validate .
+
+      - name: Build the browse page
+        run: pantry site . --out _site --repo-url https://github.com/${{ github.repository }}
+
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  # Publishes the browse page to GitHub Pages after each push to main.
+  deploy:
+    if: github.event_name == 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

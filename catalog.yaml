@@ -1,0 +1,30 @@
+# Pantry's default catalog. The format is documented at
+# https://github.com/gxmas/pantry/blob/main/docs/catalog-format.md
+# `path` values are relative to this file's directory.
+
+format: 1
+name: staples
+
+categories:
+  authoring: Write and improve skills, agents, and hooks.
+
+components:
+  - name: brief-skill
+    type: skill
+    category: authoring
+    path: components/brief-skill
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Turns a skill idea, or a change to an existing skill, into a ready-to-use authoring prompt.
+    use_when: ["/brief-skill", "before writing or revising a skill"]
+
+  - name: write-skill
+    type: skill
+    category: authoring
+    path: components/write-skill
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Writes, revises, and reviews skills for Claude Code and Codex.
+    use_when: ["/write-skill", "writing a skill from a brief", "reviewing a skill's quality"]
