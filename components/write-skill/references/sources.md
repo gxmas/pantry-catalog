@@ -30,7 +30,7 @@ Neither vendor cites measurements for these.
 
 ## Local evidence (ai-kit)
 
-- `docs/frame-task-benchmark/README.md`: a prose rewrite of frame-task scored
+- `docs/frame-task-benchmark/README.md`: a prose rewrite of plan-scope (then named frame-task) scored
   120/120 vs 119/120 (1 win, 11 ties); no demonstrated quality gain. 17.1%
   fewer total input tokens, almost all cached input; not a stable cost claim.
 - `docs/frame-task-refinements-benchmark/terminal-run/README.md`: 159/160 vs
