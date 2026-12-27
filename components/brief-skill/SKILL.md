@@ -1,6 +1,6 @@
 ---
 name: brief-skill
-description: "Gather and clarify a skill idea or a change to an existing skill, then produce a ready-to-use authoring prompt for write-skill, skill-creator, or another skill author. Use when preparing requirements or an authoring brief for a new or revised skill. General task scoping belongs to frame-task. The deliverable is a prompt; writing the skill itself is a separate task."
+description: "Gather and clarify a skill idea or a change to an existing skill, then produce a ready-to-use authoring prompt for write-skill, skill-creator, or another skill author. Use when preparing requirements or an authoring brief for a new or revised skill. General task scoping belongs to plan-scope. The deliverable is a prompt; writing the skill itself is a separate task."
 disable-model-invocation: true
 ---
 
@@ -75,7 +75,7 @@ Calibration:
   a compact prompt directly.
 - "Make the model twice as fast": keep it as a target, flag missing
   measurement context, promise nothing.
-- "Brief a change to frame-task": read frame-task, list behavior and metadata
+- "Brief a change to plan-scope": read plan-scope, list behavior and metadata
   to preserve, set mode to revise.
 
 Stop gathering:

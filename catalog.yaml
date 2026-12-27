@@ -72,3 +72,33 @@ components:
     invocation: manual
     description: Rewrites a request as a far more ambitious version of the same goal, one that feels impossible but has a path.
     use_when: ["/moonshot", "a goal feels too small or too safe"]
+
+  - name: plan-scope
+    type: skill
+    category: planning
+    path: components/plan-scope
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: auto
+    description: Turns a rough request into a task brief with the goal, scope, constraints, and what counts as done, asking only what it can't work out.
+    use_when: ["/plan-scope", "a request is vague or needs scoping before work starts"]
+
+  - name: plan-done
+    type: skill
+    category: planning
+    path: components/plan-done
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: auto
+    description: Writes acceptance criteria and a verification plan before the work starts, saying what to check, how, and what evidence counts.
+    use_when: ["/plan-done", "you want to agree on what done means before starting"]
+
+  - name: plan-approach
+    type: skill
+    category: planning
+    path: components/plan-approach
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: auto
+    description: Picks the methods and tools for a task and explains why they fit, where to start, and what would change the plan.
+    use_when: ["/plan-approach", "you're not sure how to tackle a task"]

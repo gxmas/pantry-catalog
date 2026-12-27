@@ -140,7 +140,7 @@ static review, and observed model behavior separately.
 ## Calibration
 
 - "Shorten this skill": keep all frontmatter and behavior; report removed content.
-- "Review frame-task": findings, no edits.
+- "Review plan-scope": findings, no edits.
 - "Write a skill for Terraform plan review", no detail: ask whether it gates
   applies or only comments; the workflow differs.
 - "Make this skill faster": record as a target; claim nothing without measurement.
