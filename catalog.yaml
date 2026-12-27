@@ -8,6 +8,7 @@ name: staples
 categories:
   authoring: Write and improve skills, agents, and hooks.
   reading: Make an answer or a document easier to read.
+  planning: Shape a request before the work starts.
 
 components:
   - name: brief-skill
@@ -61,3 +62,13 @@ components:
     description: Answers a request as a short, well-organized summary in plain language, or condenses your last answer when used alone.
     use_when: ["/summarize", "you want the work done but the answer kept short"]
     requires: [tldr]
+
+  - name: moonshot
+    type: skill
+    category: planning
+    path: components/moonshot
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Rewrites a request as a far more ambitious version of the same goal, one that feels impossible but has a path.
+    use_when: ["/moonshot", "a goal feels too small or too safe"]
