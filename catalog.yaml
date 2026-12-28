@@ -70,7 +70,7 @@ components:
     status: ready
     works_with: [claude-code, codex]
     invocation: manual
-    description: Rewrites a request as a far more ambitious version of the same goal, one that feels impossible but has a path.
+    description: Rewrites a request as a far more ambitious version of the same goal, one that feels impossible but has a path, returned as one copy-ready block.
     use_when: ["/moonshot", "a goal feels too small or too safe"]
 
   - name: plan-scope
