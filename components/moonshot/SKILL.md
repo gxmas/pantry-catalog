@@ -1,7 +1,7 @@
 ---
 name: moonshot
-description: 'Rewrites a request as a far more ambitious version of the same goal, one that feels impossible but has a path, returned as one copy-ready block. Use for /moonshot.'
-argument-hint: "[request | empty = your last request]"
+description: 'Rewrites a request as a far more ambitious version of the same goal, with a checkable target and a path to it, as one block ready to paste. Use when a goal feels too small or too safe. Does not do the work.'
+argument-hint: "[request to make more ambitious, or empty for your last request]"
 disable-model-invocation: true
 ---
 
