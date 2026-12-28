@@ -2,9 +2,9 @@
 
 This is the catalog the [Pantry](https://github.com/gxmas/pantry) app
 starts with. It can list any kind of component Pantry installs. Today it
-holds nine skills written here, under this catalog's license:
+holds ten skills written here, under this catalog's license:
 `brief-skill`, `write-skill`, `tldr`, `plain`, `summarize`, `moonshot`,
-`plan-scope`, `plan-done`, and `plan-approach`. You can remove it from
+`over-the-top`, `plan-scope`, `plan-done`, and `plan-approach`. You can remove it from
 Pantry or add other catalogs next to it.
 
 Browse the entries at <https://gxmas.github.io/pantry-catalog/>. CI

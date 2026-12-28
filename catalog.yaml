@@ -73,6 +73,16 @@ components:
     description: Rewrites a request as a far more ambitious version of the same goal, with a checkable target and a path to it, as one block ready to paste.
     use_when: ["/moonshot", "a goal feels too small or too safe", "before starting work, to aim it higher"]
 
+  - name: over-the-top
+    type: skill
+    category: planning
+    path: components/over-the-top
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Grows a request into the biggest goal that still contains it, pushed to its absolute limit with no feasibility check, as one block ready to paste.
+    use_when: ["/over-the-top", "even a moonshot feels too small", "you want the goal itself to grow, not just the target"]
+
   - name: plan-scope
     type: skill
     category: planning
