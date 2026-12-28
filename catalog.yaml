@@ -112,3 +112,14 @@ components:
     invocation: auto
     description: Picks the methods and tools for a task and explains why they fit, where to start, and what would change the plan.
     use_when: ["/plan-approach", "you're not sure how to tackle a task"]
+
+  - name: plan-issue
+    type: skill
+    category: planning
+    path: components/plan-issue
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Runs plan-scope, plan-done, and plan-approach on a piece of work and saves the results as an issue folder with a brief, a verification plan, and an approach, plus an updated issues index.
+    use_when: ["/plan-issue", "you want a task planned and saved as an issue before anyone builds it"]
+    requires: [plan-scope, plan-done, plan-approach]
