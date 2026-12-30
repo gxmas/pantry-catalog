@@ -8,7 +8,7 @@ holds fourteen skills written here, under this catalog's license:
 Pantry or add other catalogs next to it.
 
 [docs/pipeline.md](docs/pipeline.md) shows how the planning skills
-`core-intent`, `moonshot`, `higher-scope`, `over-the-top`, and `pr-slices`
+`core-intent`, `moonshot`, `higher-scope`, and `pr-slices`
 chain together before you hand work to a coding agent.
 
 Browse the entries at <https://gxmas.github.io/pantry-catalog/>. CI
