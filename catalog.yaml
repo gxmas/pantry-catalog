@@ -83,6 +83,16 @@ components:
     description: Grows a request into the biggest goal that still contains it, pushed to its absolute limit with no feasibility check, as one block ready to paste.
     use_when: ["/over-the-top", "even a moonshot feels too small", "you want the goal itself to grow, not just the target"]
 
+  - name: core-intent
+    type: skill
+    category: planning
+    path: components/core-intent
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Peels back a request to uncover the outcome you actually want, treating the solution you asked for as one option, as one block ready to paste.
+    use_when: ["/core-intent", "you suspect you are asking for a specific fix instead of the outcome you want", "you want to check the request before scaling it up"]
+
   - name: higher-scope
     type: skill
     category: planning
