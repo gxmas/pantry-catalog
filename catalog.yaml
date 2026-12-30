@@ -103,6 +103,16 @@ components:
     description: Steps a request up one level of scope or kind into a bold but buildable bet, between moonshot and over-the-top, as one block ready to paste.
     use_when: ["/higher-scope", "a moonshot feels too narrow but over-the-top feels detached from reality", "you want a bigger project that a real team could still build"]
 
+  - name: pr-slices
+    type: skill
+    category: planning
+    path: components/pr-slices
+    status: ready
+    works_with: [claude-code, codex]
+    invocation: manual
+    description: Splits a large request into a sequenced chain of small PR prompts, each mergeable on its own and ready to paste into a fresh coding-agent session.
+    use_when: ["/pr-slices", "a spec is too big to hand a coding agent in one session", "after core-intent, higher-scope, or moonshot, before building"]
+
   - name: plan-scope
     type: skill
     category: planning
