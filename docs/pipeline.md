@@ -8,24 +8,25 @@ This suite separates **thinking** from **building**. None of the planning skills
 
 | Skill | Direction | What It Does | When to Use |
 | :--- | :--- | :--- | :--- |
-| **`/core-intent`** | Dig **down** | Peels back your stated solution to uncover the underlying outcome and friction. Treats your original idea as optional. | You suspect you're asking for a specific feature instead of the outcome you actually want. |
+| **`/core-intent`** | Dig **down** | Names the motive behind your request in one or two sentences, free of any solution or scope. | You want to know why you are really asking before deciding what to build or how big to go. |
 | **`/moonshot`** | Push **further** | Pushes 10x along the *same narrow axis* with a concrete starting mechanism. Keeps all constraints. | Your scope is right, but your target is too timid. |
-| **`/higher-scope`** | Step **up** | Expands 1-2 adjacent dimensions (feature -> workflow, instance -> class of problem) into a bold, buildable bet. May relax one constraint. | A moonshot feels too narrow, but `over-the-top` feels detached from reality. |
-| **`/over-the-top`** | Push **past** | Expands every dimension to its logical absolute ("every repo", "permanently", "zero") with no feasibility check. | You want to break out of incremental thinking and see the theoretical limit. |
+| **`/higher-scope`** | Step **up** | Expands 1-2 adjacent dimensions (feature -> workflow, instance -> class of problem) into a bold, buildable bet. May relax one constraint. | A moonshot feels too narrow, and you want a bigger project a real team could still build. |
 | **`/pr-slices`** | Slice **down** | Decomposes an ambitious spec into a sequenced chain of small, independently mergeable PR prompts. | You have a great spec from the skills above and want to hand it to a coding agent safely. |
+
+`/over-the-top` is still in the catalog. It pushes a request to its absolute limit with no feasibility check, which can help break out of incremental thinking, but it isn't part of these pipelines.
 
 ## Recommended Pipelines
 
 ### 1. The Standard Feature Upgrade (Most Common)
 - Flow: `Raw idea -> /core-intent -> /higher-scope -> /pr-slices -> Coding Agent (PR by PR)`
-1. **`/core-intent`** strips away premature solutions so you don't scale up the wrong idea.
+1. **`/core-intent`** names the motive, so you scale up toward the reason, not toward your first idea.
 2. **`/higher-scope`** elevates the real problem into a cohesive, buildable project.
 3. **`/pr-slices`** breaks that project into 3-5 small PRs that each leave `main` green.
 4. **Coding Agent** executes PR 1 in a fresh session -> you review and merge -> paste PR 2 into a fresh session.
 
 ### 2. The Architecture Stress-Test
 - Flow: `Raw idea -> /higher-scope -> /core-intent -> Plan Mode`
-Use this when you already have an ambitious plan and want to test whether you're over-investing in the wrong mechanism. `/higher-scope` shows the full weight of your current path; `/core-intent` then asks whether a simpler mechanism could hit the same outcome.
+Use this when you already have an ambitious plan and want to test whether you're over-investing in the wrong mechanism. `/higher-scope` shows the full weight of your current path; `/core-intent` then names the motive, so you can ask whether a smaller path would serve it just as well.
 
 ### 3. The Fast Optimization
 - Flow: `Raw idea -> /moonshot -> Coding Agent (or /pr-slices if multi-PR)`
@@ -33,6 +34,6 @@ Use this when you *know* the feature or metric is right (e.g., test speed, expor
 
 ## Rules of Thumb for Coding Agents
 
-- **Never paste `/core-intent`, `/higher-scope`, or `/over-the-top` straight into Build Mode.** They are architectural briefs, not tickets. Feed them to **Plan Mode** or **`/pr-slices`** first.
+- **Never paste `/core-intent` or `/higher-scope` straight into Build Mode.** One gives a motive and the other a direction, not a ticket. Feed them to **Plan Mode** or **`/pr-slices`** first.
 - **One PR slice = one fresh agent session.** Starting each PR with a clean context window prevents drift and keeps diffs small enough for a 5-minute human review.
 - **Stop early when a slice is enough.** Because every PR from `/pr-slices` leaves `main` green and shippable, you can ship PR 1 and PR 2, learn from real usage, and skip or adjust PR 3.

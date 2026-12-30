@@ -90,8 +90,8 @@ components:
     status: ready
     works_with: [claude-code, codex]
     invocation: manual
-    description: Peels back a request to uncover the outcome you actually want, treating the solution you asked for as one option, as one block ready to paste.
-    use_when: ["/core-intent", "you suspect you are asking for a specific fix instead of the outcome you want", "you want to check the request before scaling it up"]
+    description: Names the motive behind a request in one or two sentences, free of any solution or scope.
+    use_when: ["/core-intent", "you want to know why you are really asking before choosing what to build", "you want to check a bigger version of a request still serves the same reason"]
 
   - name: higher-scope
     type: skill
